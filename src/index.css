@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #d81b60;
+  --color-secondary: #212121;
+  --color-accent: #fce4ec;
+  --color-purple: #6a1b9a;
+  --color-brand-pink: #f48fb1;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+}
+
+.bg-brand-gradient {
+  background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 50%, #f8bbd0 100%);
+}
+
+.product-card:hover .cart-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+.cart-overlay {
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: translateY(10px);
+}
